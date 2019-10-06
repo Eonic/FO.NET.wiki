@@ -4,7 +4,7 @@ FO.NET includes arbitrary font support allowing XSL-FO developers to utilise any
 
 FO.NET also allows you to control how the font should be handled in the generated PDF file.  For more information please see the section [Font Linking, Embedding and Subsetting](Font-Linking,-Embedding-and-Subsetting).
  
-Additional information regarding fonts can be found in the sections [Private%20Fonts](Private-Fonts), [Font Kerning](Font-Kerning) and [Font Limitations](Font-Limitations).
+Additional information regarding fonts can be found in the sections [Private Fonts](Private-Fonts), [Font Kerning](Font-Kerning) and [Font Limitations](Font-Limitations).
 
 **XSL-FO Font Example:**
 
